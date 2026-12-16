@@ -11,6 +11,7 @@ Data structures and algorithms implemented in Python.
 | `CircularQueue.py` | Circular queue | [docs/CircularQueue.md](docs/CircularQueue.md) |
 | `SingleLinkedList.py` | Singly linked list | [docs/SingleLinkedList.md](docs/SingleLinkedList.md) |
 | `DoublyLinkedList.py` | Doubly linked list | [docs/DoublyLinkedList.md](docs/DoublyLinkedList.md) |
+| `Sorting Algorithm/BubbleSort.py` | Bubble sort | [Sorting Algorithm/docs/BubbleSort.md](Sorting%20Algorithm/docs/BubbleSort.md) |
 
 ## Setup
 
