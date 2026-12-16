@@ -10,6 +10,7 @@ Data structures and algorithms implemented in Python.
 | `stack.py` | Stack | [docs/stack.md](docs/stack.md) |
 | `CircularQueue.py` | Circular queue | [docs/CircularQueue.md](docs/CircularQueue.md) |
 | `SingleLinkedList.py` | Singly linked list | [docs/SingleLinkedList.md](docs/SingleLinkedList.md) |
+| `DoublyLinkedList.py` | Doubly linked list | [docs/DoublyLinkedList.md](docs/DoublyLinkedList.md) |
 
 ## Setup
 
