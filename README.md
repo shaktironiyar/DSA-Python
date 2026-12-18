@@ -12,6 +12,10 @@ Data structures and algorithms implemented in Python.
 | `SingleLinkedList.py` | Singly linked list | [docs/SingleLinkedList.md](docs/SingleLinkedList.md) |
 | `DoublyLinkedList.py` | Doubly linked list | [docs/DoublyLinkedList.md](docs/DoublyLinkedList.md) |
 | `Sorting Algorithm/BubbleSort.py` | Bubble sort | [Sorting Algorithm/docs/BubbleSort.md](Sorting%20Algorithm/docs/BubbleSort.md) |
+| `Sorting Algorithm/SelectionSort.py` | Selection sort | [Sorting Algorithm/docs/SelectionSort.md](Sorting%20Algorithm/docs/SelectionSort.md) |
+| `Sorting Algorithm/InsertionSort.py` | Insertion sort | [Sorting Algorithm/docs/InsertionSort.md](Sorting%20Algorithm/docs/InsertionSort.md) |
+
+
 
 ## Setup
 
