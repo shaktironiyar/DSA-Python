@@ -14,6 +14,7 @@ Data structures and algorithms implemented in Python.
 | `Sorting Algorithm/BubbleSort.py` | Bubble sort | [Sorting Algorithm/docs/BubbleSort.md](Sorting%20Algorithm/docs/BubbleSort.md) |
 | `Sorting Algorithm/SelectionSort.py` | Selection sort | [Sorting Algorithm/docs/SelectionSort.md](Sorting%20Algorithm/docs/SelectionSort.md) |
 | `Sorting Algorithm/InsertionSort.py` | Insertion sort | [Sorting Algorithm/docs/InsertionSort.md](Sorting%20Algorithm/docs/InsertionSort.md) |
+| `Sorting Algorithm/MergeSort.py` | Merge sort | [Sorting Algorithm/docs/MergeSort.md](Sorting%20Algorithm/docs/MergeSort.md) |
 
 
 
@@ -21,5 +22,6 @@ Data structures and algorithms implemented in Python.
 
 ```bash
 uv sync
-python LinearQueue.py
+python3 LinearQueue.py
+python3 "Sorting Algorithm/BubbleSort.py"
 ```
